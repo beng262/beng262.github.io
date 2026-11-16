@@ -50,7 +50,7 @@ apps.forEach((p, i) => {
   <meta property="og:type" content="article" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="canonical" href="https://beng262.github.io/work/${p.id}.html" />
-  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="../favicon-192.png" type="image/png" sizes="192x192" />
   <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
   <script src="../assets/theme.js"></script>

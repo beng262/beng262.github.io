@@ -111,7 +111,8 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.2; }
    secondary buttons inside cards get a soft filled colour instead of a dark outline. */
 :root { --btn-main: linear-gradient(120deg, #4a86d1, #9273e0 55%, #df6ba6); --btn-soft: linear-gradient(120deg, #6f86c4, #9a86d6); }
 @media (prefers-color-scheme: dark) {
-  :root { --btn-main: linear-gradient(120deg, #5a7fe0, #8a68ea 52%, #d968a8); --btn-soft: rgba(255, 255, 255, 0.08); }
+  /* --btn-soft is a real fill in dark mode too (it was 8% white, so card buttons looked like empty outlines) */
+  :root { --btn-main: linear-gradient(120deg, #5a7fe0, #8a68ea 52%, #d968a8); --btn-soft: linear-gradient(120deg, #4d68b8, #7a64c8); }
   .btn { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.8); }
   .btn:hover { background: rgba(174, 188, 242, 0.16); box-shadow: 0 0 24px rgba(174, 188, 242, 0.2); }
 }
@@ -119,7 +120,7 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.2; }
 .btn.solid:hover, .card .btn.solid:hover { background: var(--btn-main); box-shadow: 0 8px 28px rgba(146, 115, 224, 0.42); }
 .card .btn { color: #fff; background: var(--btn-soft); border-color: transparent; }
 .card .btn:hover { background: var(--btn-soft); box-shadow: 0 8px 24px rgba(111, 134, 196, 0.35); }
-@media (prefers-color-scheme: dark) { .card .btn:not(.solid) { border-color: rgba(255, 255, 255, 0.4); } }
+@media (prefers-color-scheme: dark) { .card .btn:not(.solid):hover { box-shadow: 0 0 26px rgba(122, 100, 200, 0.45); } }
 
 /* Filter pills (projects and art) */
 .filters { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 26px; }

@@ -5,6 +5,7 @@
 window.BAGENT = [
   {
     id: "law", name: "Law", color: "#3b6ef6", url: "law.bagent.com.tr",
+    short: "Legal research",
     tagline: "An AI legal assistant for Turkish lawyers, grounded in real law.",
     does: [
       "Ask a legal question, get an answer that cites real court decisions and laws.",
@@ -29,6 +30,7 @@ window.BAGENT = [
   },
   {
     id: "research", name: "Research", color: "#0aa5c9", url: "research.bagent.com.tr",
+    short: "Company knowledge",
     tagline: "Chat with your company's documents and data, securely.",
     does: [
       "Ask across SharePoint, OneDrive, Outlook, Power BI, databases and uploads.",
@@ -53,6 +55,7 @@ window.BAGENT = [
   },
   {
     id: "roleplay", name: "Roleplay", color: "#d9a10b", url: "roleplay.bagent.com.tr",
+    short: "Sales coaching by voice",
     tagline: "Practise sales conversations with an AI customer first.",
     does: [
       "Pick a scenario, like a price objection or a security-minded IT manager, and talk to an AI customer.",
@@ -78,6 +81,7 @@ window.BAGENT = [
   },
   {
     id: "hype", name: "HYPE", color: "#e4478f", url: "hype.bagent.com.tr",
+    short: "Marketing studio",
     tagline: "An AI marketing studio for campaigns, content, email and automation.",
     does: [
       "Plan campaigns and track KPIs and channel mix on one dashboard.",
@@ -102,6 +106,7 @@ window.BAGENT = [
   },
   {
     id: "efor", name: "Efor", color: "#38c9f0", url: "efor.bagent.com.tr",
+    short: "Work hours to reports",
     tagline: "Log work hours however you like; AI turns them into reports.",
     does: [
       "Report effort as an Excel sheet, a text file, a chat sentence or calendar meetings.",
@@ -126,6 +131,7 @@ window.BAGENT = [
   },
   {
     id: "atlas", name: "Atlas", color: "#ef4444", url: "atlas.bagent.com.tr",
+    short: "Microsoft 365 security",
     tagline: "See your Microsoft 365 security, users and licences at a glance.",
     does: [
       "A tenant health dashboard: MFA coverage, risk, licence use, admin roles and storage.",
@@ -148,6 +154,7 @@ window.BAGENT = [
   },
   {
     id: "hr", name: "HR", color: "#f97316", url: "hr.bagent.com.tr",
+    short: "HR portal that acts",
     tagline: "An HR portal with a chatbot that can actually do things.",
     does: [
       "Manage employee records, the org chart, leave, events and payroll transactions.",
@@ -170,6 +177,7 @@ window.BAGENT = [
   },
   {
     id: "sign", name: "Sign", color: "#14b8a6", url: "sign.bagent.com.tr",
+    short: "Signature checks",
     tagline: "Checks whether a cheque signature matches the one on file.",
     does: [
       "Upload a cheque and a signature circular, as images or PDFs.",
@@ -187,6 +195,7 @@ window.BAGENT = [
   },
   {
     id: "platform", name: "Platform", color: "#8b5cf6", url: "bagent.com.tr",
+    short: "Sign-in and seats",
     tagline: "One home for every B-Agent product, with sign-in and seats.",
     does: [
       "Product pages, pricing and contact, in Turkish and English.",

@@ -15,8 +15,15 @@
     grid.querySelectorAll(".proj").forEach((card) => card.classList.toggle("hide", b.dataset.cat !== "All" && card.dataset.cat !== b.dataset.cat));
   });
 
-  // Project cards
-  grid.innerHTML = PROJECTS.map((p, i) => `
+  // B-Agent: one tile per product, each opening that app on the B-Agent page
+  const mark = '<svg class="bmark" viewBox="0 0 55.7 62" aria-hidden="true"><path d="M55.15,51.03c-.88,2.93-2.63,5.61-5.26,7.44-3.05,2.13-6.4,3.49-10.11,3.5l-36.16.04c-2.22,0-3.62-1.37-3.61-3.67l.05-10.87L0,40.77c-.02-1.73.5-3.77,2.23-4.57l16.8-7.73c.78-.2,1.71.3,1.71,1.13v16.29s23.01-10.33,23.01-10.33c.29-.13.6-.23.91-.29.29-.05.58-.09.87-.11,1.41-.09,2.82.33,3.99,1.13,4.94,3.33,7.35,9.02,5.62,14.74ZM2.49,16.38l12.69,5.68,23.58,10.48c.9.4,1.77.46,2.7-.05,9-4.82,13.49-15.51,8.29-24.03C47,3.94,41.25.03,35.77.03L3.37,0C1.33,0,.06,1.64.07,3.5l.02,9.33c0,1.69.93,2.89,2.4,3.55Z"/></svg>';
+  const apps = $("#suiteApps");
+  if (apps && window.BAGENT) {
+    apps.innerHTML = BAGENT.map((p) => `<a class="app" href="bagent.html#${esc(p.id)}" style="--c:${esc(p.color)}" title="${esc(p.tagline)}"><span class="app-top">${mark}<b>${esc(p.name)}</b></span><small>${esc(p.short || "")}</small></a>`).join("");
+  }
+
+  // Project cards (B-Agent has its own section above, so it is left out here)
+  grid.innerHTML = PROJECTS.map((p, i) => p.id === "bagent" ? "" : `
     <button type="button" class="proj card lift reveal" data-i="${i}" data-cat="${esc(p.cat)}" aria-haspopup="dialog">
       <div class="thumb"><img src="img/${p.img}.webp" alt="${esc(p.name)}" loading="lazy" width="1600" height="1000" class="${p.pixel ? "pixel" : ""}" /></div>
       <div class="body"><div class="title">${esc(p.name)}</div><div class="meta">${esc(p.kind)}</div><p class="line">${esc(p.line)}</p></div>
