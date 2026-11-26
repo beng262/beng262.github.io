@@ -236,11 +236,11 @@ window.PROJECTS = [
     links: [["See all nine apps", "bagent.html"]],
   },
   {
-    id: "littlehours", name: "Little Hours", cat: "Games", img: "personal/topia-landscape", kind: "Godot 4 · in development", pixel: true,
+    id: "littlehours", name: "Little Hours", cat: "Games", img: "personal/littlehours-logo", kind: "Godot 4 · in development",
     line: "A cozy pixel-art life sim for phones: your home, a farm, pets and a seaside town.",
     points: ["Eleven places, plus farming, cooking, fishing, decorating, weather and a day and night cycle.", "Neighbours make small talk written on the phone itself by a small offline AI model (Qwen3 1.7B).", "Sound made in code, a Turkish translation, and Android, iOS and web builds."],
     tags: ["Godot 4", "GDScript", "On-device AI", "Pixel art"],
-    links: [], note: "Private repository", gallery: ["personal/topia-light", "personal/topia-town", "personal/topia-dusk"],
+    links: [], note: "Private repository", gallery: ["personal/topia-landscape", "personal/topia-light", "personal/topia-town", "personal/topia-dusk"],
   },
   {
     id: "godotbook", name: "Learning Godot", cat: "Web & tools", img: "personal/godot-book", kind: "A free short book · ★ 2",
