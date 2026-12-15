@@ -24,10 +24,17 @@ apps.forEach((p, i) => {
   const prev = apps[(i - 1 + apps.length) % apps.length], next = apps[(i + 1) % apps.length];
   const title = `B-Agent ${p.name} – case study – Bengisu Saraç`;
   const ogImg = fs.existsSync(path.join(root, `img/og/${p.id}.png`)) ? `img/og/${p.id}.png` : "img/og.png";
-  const shots = p.shots.map(([src, cap], j) => `
-        <figure class="${j ? "shot" : "shot main"}">
+  // the demo clip leads the gallery; it plays on request (controls), so nothing moves on its own here
+  const video = p.video ? `
+        <figure class="shot main">
           <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url">${icon("lock")}${esc(p.url)}</span></div>
-          <picture>${p.themed ? `<source srcset="../img/${src}-dark.webp" media="(prefers-color-scheme: dark)" />` : ""}<img src="../img/${src}.webp" alt="${esc(`B-Agent ${p.name}: ${cap}`)}" width="1440" height="900" ${j ? 'loading="lazy"' : 'fetchpriority="high"'} data-zoom="${esc(`B-Agent ${p.name} · ${cap}`)}" data-group="shots" /></picture></div>
+          <video src="../img/${p.video[0]}.mp4" poster="../img/${p.video[0]}.webp" controls muted loop playsinline preload="none" width="1440" height="900" aria-label="${esc(`B-Agent ${p.name} demo: ${p.video[1]}`)}"></video></div>
+          <figcaption>Demo: ${esc(p.video[1])}</figcaption>
+        </figure>` : "";
+  const shots = video + p.shots.map(([src, cap], j) => `
+        <figure class="${j || p.video ? "shot" : "shot main"}">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url">${icon("lock")}${esc(p.url)}</span></div>
+          <picture>${p.themed ? `<source srcset="../img/${src}-dark.webp" media="(prefers-color-scheme: dark)" />` : ""}<img src="../img/${src}.webp" alt="${esc(`B-Agent ${p.name}: ${cap}`)}" width="1440" height="900" ${j ? 'loading="lazy"' : p.video ? 'loading="lazy"' : 'fetchpriority="high"'} data-zoom="${esc(`B-Agent ${p.name} · ${cap}`)}" data-group="shots" /></picture></div>
           <figcaption>${esc(cap)}</figcaption>
         </figure>`).join("");
   const numbers = (c.numbers || []).map((n) => `<div class="num"><b>${esc(n.value)}</b><span>${esc(n.label)}</span></div>`).join("");

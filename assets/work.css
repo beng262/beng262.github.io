@@ -24,6 +24,7 @@
 .url { margin: 0 auto; display: inline-flex; align-items: center; gap: 6px; padding: 3px 12px; border-radius: 8px; background: var(--card); font-size: 12px; color: var(--ink-2); }
 .url .ic { width: 11px; height: 11px; color: #28a764; }
 .shot img { width: 100%; height: auto; cursor: zoom-in; }
+.shot video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; background: #0f1116; }
 .shot:not(.main) .url { display: none; }
 .shot figcaption { color: var(--ink-2); font-size: 13.5px; padding: 8px 4px 0; }
 

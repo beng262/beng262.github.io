@@ -1,10 +1,12 @@
 // Everything the home page lists. Edit text here; index.html only lays it out.
-// shots: [file under img/, caption]. Screens come from the live apps (in Turkish);
+// shots: [file under img/, caption]. video: [img/<file>.mp4 and its .webp poster, caption], a silent clip
+// recorded in the live app. Screens come from the live apps (in Turkish);
 // people and company names in them are replaced with made-up ones.
 
 window.BAGENT = [
   {
     id: "law", name: "Law", color: "#3b6ef6", url: "law.bagent.com.tr",
+    video: ["law/demo", "A labour-law question answered with case law, then the severance calculator"],
     short: "Legal research",
     tagline: "An AI legal assistant for Turkish lawyers, grounded in real law.",
     does: [
@@ -30,6 +32,7 @@ window.BAGENT = [
   },
   {
     id: "research", name: "Research", color: "#0aa5c9", url: "research.bagent.com.tr",
+    video: ["research/demo", "A plain-Turkish question answered from a sales database"],
     short: "Company knowledge",
     tagline: "Chat with your company's documents and data, securely.",
     does: [
@@ -55,6 +58,7 @@ window.BAGENT = [
   },
   {
     id: "roleplay", name: "Roleplay", color: "#d9a10b", url: "roleplay.bagent.com.tr",
+    video: ["roleplay/demo", "A live avatar call with Emre, a security-minded IT manager, then the coaching score"],
     short: "Sales coaching by voice",
     tagline: "Practise sales conversations with an AI customer first.",
     does: [
@@ -81,6 +85,7 @@ window.BAGENT = [
   },
   {
     id: "hype", name: "HYPE", color: "#e4478f", url: "hype.bagent.com.tr",
+    video: ["hype/demo", "The content studio writes an Instagram post from a short brief"],
     short: "Marketing studio",
     tagline: "An AI marketing studio for campaigns, content, email and automation.",
     does: [
@@ -106,6 +111,7 @@ window.BAGENT = [
   },
   {
     id: "efor", name: "Efor", color: "#38c9f0", url: "efor.bagent.com.tr",
+    video: ["efor/demo", "Asking the assistant about this month, then the project effort board"],
     short: "Work hours to reports",
     tagline: "Log work hours however you like; AI turns them into reports.",
     does: [
@@ -131,6 +137,7 @@ window.BAGENT = [
   },
   {
     id: "atlas", name: "Atlas", color: "#ef4444", url: "atlas.bagent.com.tr",
+    video: ["atlas/demo", "Licences, storage and Teams across a whole tenant"],
     short: "Microsoft 365 security",
     tagline: "See your Microsoft 365 security, users and licences at a glance.",
     does: [
@@ -154,6 +161,7 @@ window.BAGENT = [
   },
   {
     id: "hr", name: "HR", color: "#f97316", url: "hr.bagent.com.tr",
+    video: ["hr/demo", "The HR portal and its people directory"],
     short: "HR portal that acts",
     tagline: "An HR portal with a chatbot that can actually do things.",
     does: [
@@ -195,6 +203,7 @@ window.BAGENT = [
   },
   {
     id: "platform", name: "Platform", color: "#8b5cf6", url: "bagent.com.tr",
+    video: ["bagent/platform-demo", "app.bagent.com.tr, top to bottom"],
     short: "Sign-in and seats",
     tagline: "One home for every B-Agent product, with sign-in and seats.",
     does: [
