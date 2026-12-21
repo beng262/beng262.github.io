@@ -58,7 +58,7 @@ window.BAGENT = [
   },
   {
     id: "roleplay", name: "Roleplay", color: "#d9a10b", url: "roleplay.bagent.com.tr",
-    video: ["roleplay/demo", "A live avatar call with Emre, a security-minded IT manager, then the coaching score"],
+    video: ["roleplay/demo", "A 2-minute tour: a live practice call, scenarios, practice modes, the quiz, voices, progress, the scenario editor and admin tools"],
     short: "Sales coaching by voice",
     tagline: "Practise sales conversations with an AI customer first.",
     does: [
