@@ -32,7 +32,7 @@ window.BAGENT = [
   },
   {
     id: "research", name: "Research", color: "#0aa5c9", url: "research.bagent.com.tr",
-    video: ["research/demo", "A plain-Turkish question answered from a sales database"],
+    video: ["research/demo", "A 20-second tour: a plain-Turkish question becomes a sourced table, an export, a short summary and follow-up questions"],
     short: "Company knowledge",
     tagline: "Chat with your company's documents and data, securely.",
     does: [
