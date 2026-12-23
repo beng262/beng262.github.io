@@ -239,7 +239,7 @@ window.CATS = ["All", "AI & cloud", "Games", "Apps", "Web & tools", "Coursework"
 window.PROJECTS = [
   {
     id: "bagent", name: "B-Agent", cat: "AI & cloud", img: "personal/bagent-cover", kind: "Product family · UnifyTech",
-    line: "Nine AI products I built end to end: legal research, company knowledge, sales coaching, HR, marketing and more.",
+    line: "Nine AI products built end to end: legal research, company knowledge, sales coaching, HR, marketing and more.",
     points: ["A legal assistant that searches about 11 million court decisions and checks every citation.", "Chat over SharePoint, OneDrive, Outlook and databases, encrypted per user.", "A sales coach you talk to by voice, an HR chatbot that can act, a marketing studio."],
     tags: ["Azure OpenAI", "Azure AI Search", "React", "Node.js", "Python"],
     links: [["See all nine apps", "bagent.html"]],
@@ -252,7 +252,7 @@ window.PROJECTS = [
     links: [], note: "Private repository", gallery: ["personal/topia-landscape", "personal/topia-light", "personal/topia-town", "personal/topia-dusk"],
   },
   {
-    id: "godotbook", name: "Learning Godot", cat: "Web & tools", img: "personal/godot-book", kind: "A free short book · ★ 2",
+    id: "godotbook", name: "Learning Godot", cat: "Web & tools", img: "personal/godot-book", kind: "A free short book",
     line: "A short book that teaches Godot 4 by opening up one finished game.",
     points: ["12,040 lines of real code, 4 parts and 11 chapters.", "24 exercises you can check, each ending in something that runs.", "Plain HTML and CSS on GitHub Pages."],
     tags: ["Godot 4", "Technical writing", "HTML", "CSS"],
